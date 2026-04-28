@@ -1,0 +1,22 @@
+﻿node_modules/
+venv/
+env/
+.env
+.env.*
+dist/
+build/
+.next/
+.cache/
+# Blokir file model & binary besar
+*.pth
+*.onnx
+*.dll
+*.pyd
+*.so
+*.exe
+*.zip
+*.rar
+*.7z
+# Blokir semua file di atas 50MB (just in case)
+**/*
+!**/*.*
